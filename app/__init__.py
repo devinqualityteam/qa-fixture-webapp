@@ -1,0 +1,1 @@
+"""Trailboard application package."""
