@@ -1,4 +1,6 @@
 def filter_reports(reports, state="", trail=""):
+    state = state.strip()
+    trail = trail.strip()
     return [
         report
         for report in reports
